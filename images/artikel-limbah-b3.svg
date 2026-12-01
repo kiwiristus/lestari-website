@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Ilustrasi makeup kadaluwarsa dan penanganan limbah B3">
+  <defs>
+    <linearGradient id="bg4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#faece8"/>
+      <stop offset="55%" stop-color="#fffaf7"/>
+      <stop offset="100%" stop-color="#f3eed8"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg4)"/>
+  <circle cx="120" cy="300" r="105" fill="#f3d9d2" opacity="0.55"/>
+  <circle cx="525" cy="95" r="95" fill="#e4ecd3" opacity="0.55"/>
+
+  <!-- Lipstick -->
+  <g transform="translate(148,118)">
+    <path d="M14 54 L14 14 L42 2 C44 18, 44 42, 42 54 Z" fill="#c7685b" stroke="#2a3f2b" stroke-width="3"/>
+    <rect x="10" y="54" width="36" height="36" rx="4" fill="#e8d6cc" stroke="#2a3f2b" stroke-width="3"/>
+    <rect x="6" y="90" width="44" height="96" rx="8" fill="#2a3f2b"/>
+  </g>
+
+  <!-- Eyeshadow Compact -->
+  <g transform="translate(230,180)">
+    <rect x="0" y="0" width="124" height="124" rx="22" fill="#ffffff" stroke="#2a3f2b" stroke-width="3.2"/>
+    <circle cx="38" cy="40" r="18" fill="#d3968c"/>
+    <circle cx="86" cy="40" r="18" fill="#a86d64"/>
+    <circle cx="38" cy="84" r="18" fill="#839958"/>
+    <circle cx="86" cy="84" r="18" fill="#e8cf9b"/>
+  </g>
+
+  <!-- Safety / B3 Shield Badge -->
+  <g transform="translate(396,104)">
+    <path d="M62 8 L116 30 L116 86 C116 128, 92 158, 62 174 C32 158, 8 128, 8 86 L8 30 Z" fill="#ffffff" stroke="#2a3f2b" stroke-width="3.2"/>
+    <path d="M62 24 L100 40 L100 84 C100 116, 82 140, 62 154 C42 140, 24 116, 24 84 L24 40 Z" fill="#fbe3de"/>
+    <!-- Warning Triangle -->
+    <polygon points="62,52 90,104 34,104" fill="#d3968c" stroke="#2a3f2b" stroke-width="2.8" stroke-linejoin="round"/>
+    <line x1="62" y1="68" x2="62" y2="85" stroke="#2a3f2b" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="62" cy="95" r="2.5" fill="#2a3f2b"/>
+    <text x="62" y="128" text-anchor="middle" font-family="Manrope, Segoe UI, sans-serif" font-size="13" font-weight="800" fill="#2a3f2b">LIMBAH B3</text>
+  </g>
+
+  <!-- Leaf accent -->
+  <path d="M475 316 C502 288, 540 284, 558 304 C536 332, 502 334, 475 316 Z" fill="#839958" opacity="0.72"/>
+</svg>

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Ilustrasi ekonomi sirkular industri kecantikan">
+  <defs>
+    <linearGradient id="bg5" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e5eed6"/>
+      <stop offset="50%" stop-color="#fffaf7"/>
+      <stop offset="100%" stop-color="#f7e7e2"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg5)"/>
+  <circle cx="320" cy="200" r="145" fill="#ffffff" opacity="0.7"/>
+
+  <!-- Circular Flow Ring -->
+  <circle cx="320" cy="200" r="118" fill="none" stroke="#839958" stroke-width="6" stroke-dasharray="152 34" stroke-linecap="round"/>
+  <circle cx="320" cy="200" r="118" fill="none" stroke="#d3968c" stroke-width="6" stroke-dasharray="152 218" stroke-dashoffset="-184" stroke-linecap="round"/>
+
+  <!-- Arrow heads on circle -->
+  <polygon points="434,174 446,196 422,194" fill="#839958"/>
+  <polygon points="206,226 194,204 218,206" fill="#d3968c"/>
+
+  <!-- Center Cosmetic Bottle + Leaf -->
+  <g transform="translate(284,122)">
+    <rect x="8" y="48" width="56" height="96" rx="16" fill="#e4ecd3" stroke="#2a3f2b" stroke-width="3.2"/>
+    <rect x="18" y="72" width="36" height="48" rx="8" fill="#ffffff" stroke="#839958" stroke-width="2"/>
+    <rect x="22" y="24" width="28" height="24" rx="6" fill="#d3968c" stroke="#2a3f2b" stroke-width="3"/>
+    <path d="M36 82 C44 92, 44 102, 36 108 C28 102, 28 92, 36 82 Z" fill="#839958"/>
+  </g>
+
+  <!-- 4 Pillar Nodes -->
+  <g font-family="Manrope, Segoe UI, sans-serif" font-size="11.5" font-weight="800" fill="#2a3f2b">
+    <rect x="262" y="54" width="116" height="32" rx="16" fill="#ffffff" stroke="#cfdcb5" stroke-width="2"/>
+    <text x="320" y="74" text-anchor="middle">REUSE</text>
+
+    <rect x="424" y="184" width="118" height="32" rx="16" fill="#ffffff" stroke="#ead8d2" stroke-width="2"/>
+    <text x="483" y="204" text-anchor="middle">REMAKE</text>
+
+    <rect x="262" y="314" width="116" height="32" rx="16" fill="#ffffff" stroke="#ead8d2" stroke-width="2"/>
+    <text x="320" y="334" text-anchor="middle">DONASI</text>
+
+    <rect x="98" y="184" width="118" height="32" rx="16" fill="#ffffff" stroke="#cfdcb5" stroke-width="2"/>
+    <text x="157" y="204" text-anchor="middle">REDUCE</text>
+  </g>
+</svg>

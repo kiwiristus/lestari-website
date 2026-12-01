@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" role="img" aria-label="Ilustrasi membersihkan kemasan kosmetik sebelum didaur ulang">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#e9f1f0"/>
+      <stop offset="55%" stop-color="#fffaf7"/>
+      <stop offset="100%" stop-color="#e8efe0"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg3)"/>
+  <circle cx="145" cy="96" r="95" fill="#dcebf0" opacity="0.65"/>
+  <circle cx="510" cy="300" r="105" fill="#e4ecd3" opacity="0.65"/>
+
+  <!-- Water stream arc -->
+  <path d="M120 82 Q240 62, 290 156" fill="none" stroke="#6aa5b3" stroke-width="7" stroke-linecap="round" opacity="0.55"/>
+  <path d="M140 100 Q230 85, 272 162" fill="none" stroke="#9ac9d4" stroke-width="4" stroke-linecap="round" opacity="0.75"/>
+
+  <!-- Clean Sparkle Jar -->
+  <g transform="translate(218,154)">
+    <rect x="0" y="34" width="120" height="122" rx="20" fill="#ffffff" stroke="#2a3f2b" stroke-width="3.2"/>
+    <rect x="12" y="50" width="96" height="92" rx="12" fill="#eaf5f7"/>
+    <!-- Clean inner wave -->
+    <path d="M12 108 Q36 96, 60 108 T108 108 L108 130 Q108 142, 96 142 L24 142 Q12 142, 12 130 Z" fill="#cbe5eb"/>
+    <!-- Lid open beside -->
+    <rect x="16" y="8" width="88" height="20" rx="8" fill="#839958" stroke="#2a3f2b" stroke-width="3"/>
+  </g>
+
+  <!-- Clean Serum Bottle next to it -->
+  <g transform="translate(382,118)">
+    <rect x="10" y="48" width="64" height="128" rx="18" fill="#ffffff" stroke="#2a3f2b" stroke-width="3.2"/>
+    <rect x="20" y="72" width="44" height="82" rx="10" fill="#f7f4d5" opacity="0.8"/>
+    <rect x="26" y="24" width="32" height="24" rx="6" fill="#d3968c" stroke="#2a3f2b" stroke-width="3"/>
+  </g>
+
+  <!-- Bubbles & sparkles -->
+  <circle cx="195" cy="145" r="14" fill="#ffffff" stroke="#6aa5b3" stroke-width="2.5"/>
+  <circle cx="168" cy="182" r="9" fill="#ffffff" stroke="#6aa5b3" stroke-width="2"/>
+  <circle cx="362" cy="122" r="11" fill="#ffffff" stroke="#839958" stroke-width="2"/>
+  <path d="M474 114 L479 128 L493 133 L479 138 L474 152 L469 138 L455 133 L469 128 Z" fill="#839958"/>
+  <path d="M170 278 L173 288 L183 291 L173 294 L170 304 L167 294 L157 291 L167 288 Z" fill="#6aa5b3"/>
+
+  <!-- Botanical leaf -->
+  <path d="M490 274 C520 245, 558 242, 574 264 C550 292, 514 294, 490 274 Z" fill="#9cb36f" opacity="0.78"/>
+</svg>
