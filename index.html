@@ -81,9 +81,30 @@ header{
   border-bottom:1px solid rgba(234, 226, 218, 0.7);
 }
 .nav{display:flex;align-items:center;gap:14px;padding:12px 0;flex-wrap:nowrap}
-.brand{display:flex;flex-direction:column;line-height:1.1}
-.brand b{font-size:19px;letter-spacing:.6px;color:var(--dark)}
-.brand small{font-size:8.5px;color:var(--rosy);font-weight:700;letter-spacing:.6px}
+
+/* LOGO LESTARI - UKURAN NAVBAR */
+.brand {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  overflow: visible;
+}
+
+.brand img {
+    width: 150px;
+    height: 70px;
+    object-fit: contain;
+}
+
+/* Tampilan tablet dan HP */
+@media (max-width: 768px) {
+  .brand img,
+  .brand-logo {
+    width: 120px;
+    height: 75px;
+  }
+}
 
 nav.links{
   display:flex;
@@ -2449,6 +2470,10 @@ nav.links.has-pill a.active:hover {
     transform: none !important;
   }
 }
+/* MENGATUR POSISI LOGO LESTARI */
+header .nav .brand-logo {
+    transform: translate(-20px, -5px);
+}
 
 
 </style>
@@ -2460,7 +2485,9 @@ nav.links.has-pill a.active:hover {
      ========================================================= -->
 <header>
   <div class="wrap nav">
-    <a class="brand" href="#beranda" aria-label="LESTARI beranda"><b>LESTARI</b><small>GERAKAN SIRKULAR KECANTIKAN</small></a>
+    <a class="brand" href="#beranda" aria-label="LESTARI">
+  <img src="images/LOGO-lestari.svg" alt="Logo LESTARI" class="brand-logo">
+</a>
     <nav class="links" aria-label="Menu utama">
       <span class="nav-pill" aria-hidden="true"></span>
       <a href="#beranda" data-p="beranda">Beranda</a>
